@@ -7,9 +7,21 @@ support reflection and do not replace qualified scholarly guidance.
 
 ## Open in Android Studio
 
-1. Open the `quran-ai-guide` folder as an Android project.
-2. Let Gradle download the configured Android dependencies.
-3. Run the `app` configuration on an emulator or device.
+1. Install Android Studio.
+2. Clone the project:
+
+   ```bash
+   git clone https://github.com/shaiksabeer056/AI-QURAN.git
+   ```
+
+3. Open the cloned `AI-QURAN` folder in Android Studio.
+4. Wait for Gradle sync and dependencies to finish.
+5. Start an Android emulator or connect an Android phone with USB debugging.
+6. Click **Run**. The app opens with **Daily Quran Reflection**.
+7. Tap **Next reflection** to cycle through the prompts.
+
+No API key or internet connection is required. The app currently provides
+reflection prompts, not an AI chat or fatwa service.
 
 ## Recommended AI integration
 
